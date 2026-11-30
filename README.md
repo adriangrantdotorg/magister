@@ -8,11 +8,11 @@ Magister is a Claude Plugin that enables AI-Agent run businesses to learn from e
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE.txt)
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-D97757.svg)](https://code.claude.com/docs/en/plugins)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-magister.adriangrant.org-C9A45C.svg)](https://magister.adriangrant.org)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-magister..org-C9A45C.svg)](https://magister..org)
 [![Version](https://img.shields.io/github/v/release/adriangrantdotorg/magister?color=orange&label=Version)](https://github.com/adriangrantdotorg/magister/releases)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/adriangrantdotorg/magister/pulls)
 
-https://github.com/user-attachments/assets/8ba8e0da-e2d0-42b6-b3fa-9852bc5d6722
+https://github.com/user-attachments/assets/e7854d7a-3efb-4e9e-9f38-81a488522715
 
 ## ⬇️ Why Install?
 
