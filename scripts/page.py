@@ -197,10 +197,10 @@ class Page:
         if self.sample:
             foot = (f'<footer class="foot"><span>*This is a demo using example data. For the real thing visit '
                     f'<a href="{self.github}" target="_blank" rel="noopener">GitHub{NEWTAB}</a>.</span>'
-                    f'<span>Created by <a href="{LINKEDIN}" target="_blank" rel="noopener">A&#100;rian Grant{NEWTAB}</a> · © <span class="yr">{datetime.now().year}</span></span></footer>')
+                    f'<span>Created by <a href="{LINKEDIN}" target="_blank" rel="noopener">Adrian Grant{NEWTAB}</a> · © <span class="yr">{datetime.now().year}</span></span></footer>')
         else:
             foot = (f'<footer class="foot"><span>Read {logs} logs · Updated {esc(updated)} · Nothing left this computer.</span>'
-                    f'<span>Created by <a href="{LINKEDIN}" target="_blank" rel="noopener">A&#100;rian Grant{NEWTAB}</a> · © <span class="yr">{datetime.now().year}</span></span></footer>')
+                    f'<span>Created by <a href="{LINKEDIN}" target="_blank" rel="noopener">Adrian Grant{NEWTAB}</a> · © <span class="yr">{datetime.now().year}</span></span></footer>')
         chip = '<span class="demo">Example Data</span>' if self.sample else ""
         nav = (ASSETS / "nav.html").read_text().replace("{{CHIP}}", chip)
         fonts = (ASSETS / "fonts.txt").read_text().strip()
