@@ -3,6 +3,6 @@
   "slug": "magister",
   "tagline": "What one of your companies learned, the others get the same day.",
   "description": "Reads the AI agent logs of several companies, finds lessons one company learned that another has not used, and spots work done twice.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": "A\u0064rian Grant"
 }

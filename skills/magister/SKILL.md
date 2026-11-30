@@ -41,7 +41,7 @@ Run `lessons status`.
 
 ## 2. First run: set up, with two questions at most
 
-Ask one question (use AskUserQuestion when you have it), in the fixed words of `samples/chat-of-record.md`: the question **"How would you like to start?"** and two options, each with its description
+Ask one question (use AskUserQuestion when you have it), in the signed-off words of `samples/chat-of-record.md`: the question **"How would you like to start?"** and two options, each with its description
 word for word: **"Try it on example data"** ("2 real e-commerce brands, “Live it Up” and “HeySunday”, with 120
 made-up logs.") and **"Use my own logs"** ("your own Claude Code projects, grouped by company.").
 

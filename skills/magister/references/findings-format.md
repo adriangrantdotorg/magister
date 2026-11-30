@@ -68,7 +68,7 @@ What the script works out by itself, so never write it: dollars a month, days te
 - Every rate is a percentage that says what it is a percentage of: "keeps about 10% of users", "20% off kept 10% of
   customers", never "1 in 10" and never a bare "kept 10%".
 - An offer, feature or screen option is in quotes and Title Case: "Skip Next Month", "Most Popular".
-- **Every lesson has a clear value, never vague information.**
+- **Every lesson has a clear value: never give vague information in the value section.**
   `money` when the logs give all four numbers (then no `result`: the page shows the money); otherwise `result`: the measured change at the `from` company, a
   number plus what it measures, quoted from its log (the script checks the number is in the quote). No money and no
   result means no clear value: it is not a lesson, and the report refuses it. Never write "not priced" or a value
