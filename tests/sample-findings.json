@@ -1,0 +1,118 @@
+{
+  "lessons": [
+    {
+      "key": "cancel-screen-skip-next-month",
+      "title": "Offer \"Skip Next Month\" on the cancel screen",
+      "from": "HeySunday",
+      "learned": "HeySunday tested “Skip Next Month” against “20% Off” on its cancel screen for 21 days. “Skip Next Month” kept 2.5× as many cancelling customers as “20% Off”.",
+      "insight": "Cancelling customers want a pause, not a lower price",
+      "instruction": "On the cancel screen, offer “Skip Next Month” first (no delivery and no charge that month, then deliveries start again) instead of a discount. Do not test a bigger discount first: HeySunday’s 21-day test showed “Skip Next Month” keeps 2.5× as many cancelling customers as “20% Off” (25% against 10%).",
+      "evidence": [
+        {
+          "log": "heysunday/2026-10-22-cancel-test-result",
+          "quote": "\"Skip next month\" keeps 1 in 4 customers who start to cancel"
+        },
+        {
+          "log": "heysunday/2026-10-01-cancel-test-setup",
+          "quote": "no delivery and no charge that month, then deliveries start again"
+        }
+      ],
+      "test_logs": [
+        "heysunday/2026-10-01-cancel-test-setup",
+        "heysunday/2026-10-22-cancel-test-result"
+      ],
+      "to": [
+        {
+          "company": "Live it Up",
+          "gap": "Live it Up’s cancel screen offers “20% Off” and keeps about 10% of users. Its next planned step is to test a bigger discount, “30% Off”, in December.",
+          "evidence": [
+            {
+              "log": "live-it-up/2026-10-12-cancel-flow-review",
+              "quote": "The cancel screen offers 20% off the next order and keeps about 1 in 10 of them"
+            },
+            {
+              "log": "live-it-up/2026-11-09-churn-report",
+              "quote": "Suggested next step: test a bigger discount, 30% off, starting in December"
+            }
+          ],
+          "money": {
+            "what": "cancel attempts",
+            "per_month": {
+              "value": 1200,
+              "log": "live-it-up/2026-10-12-cancel-flow-review",
+              "quote": "About 1,200 subscribers start to cancel each month"
+            },
+            "rate_now": {
+              "value": 0.1,
+              "log": "live-it-up/2026-10-12-cancel-flow-review",
+              "quote": "keeps about 1 in 10 of them"
+            },
+            "rate_proven": {
+              "value": 0.25,
+              "log": "heysunday/2026-10-22-cancel-test-result",
+              "quote": "keeps 1 in 4 customers who start to cancel"
+            },
+            "value_each": {
+              "value": 45,
+              "log": "live-it-up/2026-10-12-cancel-flow-review",
+              "quote": "The subscription is $45 a month"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "late-order-texts",
+      "title": "Text customers when an order runs late",
+      "from": "Live it Up",
+      "learned": "Live it Up texts a customer when an order is 2 or more days late, with the new delivery date and the tracking link. In the first week, \"where is my order\" tickets fell 40%.",
+      "instruction": "When an order is 2 or more days late, text the customer the new delivery date and the tracking link before they ask. Live it Up did this and \"where is my order\" tickets fell 40% in the first week.",
+      "evidence": [
+        {
+          "log": "live-it-up/2026-10-26-late-order-texts-result",
+          "quote": "\"where is my order\" tickets fell 40%"
+        },
+        {
+          "log": "live-it-up/2026-10-19-late-order-texts-setup",
+          "quote": "when an order is 2 or more days late, the customer gets a text with the new delivery date"
+        }
+      ],
+      "to": [
+        {
+          "company": "HeySunday",
+          "gap": "\"Where is my order\" is HeySunday's top ticket type every week, and each one is answered by hand.",
+          "evidence": [
+            {
+              "log": "heysunday/2026-11-13-support-inbox-sweep",
+              "quote": "each one is answered by hand after looking up the tracking page"
+            }
+          ]
+        }
+      ],
+      "result": {
+        "value": "−40%",
+        "what": "“where is my order” tickets in the first week",
+        "log": "live-it-up/2026-10-26-late-order-texts-result",
+        "quote": "\"where is my order\" tickets fell 40%"
+      }
+    }
+  ],
+  "repeats": [
+    {
+      "key": "win-back-emails",
+      "title": "Win-back emails for people who cancelled",
+      "what": "Both companies built a three-email series for customers who cancelled, timed at day 3, day 14 and day 30. Live it Up built its own a month later, from nothing.",
+      "built": {
+        "HeySunday": [
+          "heysunday/2026-10-05-win-back-emails-build",
+          "heysunday/2026-10-06-win-back-emails-wire-up"
+        ],
+        "Live it Up": [
+          "live-it-up/2026-11-03-win-back-emails-plan-and-draft",
+          "live-it-up/2026-11-04-win-back-emails-third-email",
+          "live-it-up/2026-11-05-win-back-emails-wire-up"
+        ]
+      }
+    }
+  ]
+}

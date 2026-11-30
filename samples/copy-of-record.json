@@ -1,0 +1,25 @@
+{
+  "_about": "The signed-off wording for the example data (the reviewed page, design/plugin-page-round-4/final.html, 11-28-26). On example data the report uses these words for each lesson, matched by the company it was learned from; the numbers and quotes still come from the run and are checked.",
+  "lessons": [
+    {
+      "from": "HeySunday",
+      "title": "Offer \"Skip Next Month\" on the cancel screen",
+      "learned": "HeySunday tested “Skip Next Month” against “20% Off” on its cancel screen for 21 days. “Skip Next Month” kept 2.5× as many cancelling customers as “20% Off”.",
+      "insight": "Cancelling customers want a pause, not a lower price",
+      "instruction": "On the cancel screen, offer “Skip Next Month” first (no delivery and no charge that month, then deliveries start again) instead of a discount. Do not test a bigger discount first: HeySunday’s 21-day test showed “Skip Next Month” keeps 2.5× as many cancelling customers as “20% Off” (25% against 10%).",
+      "gap": {
+        "Live it Up": "Live it Up’s cancel screen offers “20% Off” and keeps about 10% of users. Its next planned step is to test a bigger discount, “30% Off”, in December."
+      }
+    },
+    {
+      "from": "Live it Up",
+      "title": "Text customers when an order runs late, before they ask",
+      "learned": "Live it Up started texting customers when an order is 2 or more days late, with the new date and tracking link. In the first week, \"where is my order\" tickets fell 40%.",
+      "insight": null,
+      "instruction": "When an order is 2 or more days late, text the customer the new delivery date and the tracking link before they write in. Live it Up did this and \"where is my order\" tickets fell 40% in the first week.",
+      "gap": {
+        "HeySunday": "At HeySunday, \"where is my order\" is the top ticket type every week, about 36% of tickets, and each is answered by hand after looking up tracking."
+      }
+    }
+  ]
+}
