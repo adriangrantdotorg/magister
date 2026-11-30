@@ -173,7 +173,7 @@ figure{margin:0}
 .ltitle{font:600 13px/1 "Source Sans 3",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-text);margin-bottom:-18px}
 @media (max-width:640px){.pair.fD.g{gap:70px}}
 
-/* his pick (11-25-26): C Breathing Filament + round 4's B Spotlight: the rest of each screen dims */
+/* C Breathing Filament + round 4's B Spotlight: the rest of each screen dims */
 .spot .focus{position:relative;z-index:3;box-shadow:0 0 0 2000px rgba(8,8,8,.46)}
 .pair.fD.g.spot{gap:128px}
 .pair.spot .col .phone{--z:.56}
@@ -239,7 +239,7 @@ body{background:var(--bg)}
 /* motion 6 · the screen you point at rises 10 px (the gold bracket follows it). It never reaches the number above it
    (11-25-26: a 28 px rise covered "10% retention rate"): the number sits 26 px above the screen, so 16 px stay clear.
    The phone is drawn with zoom, which also scales its own transform: dividing by it makes the rise a real 10 px.
-   No glow behind the With Learning screen (removed 11-25-26, his ask). */
+   No glow behind the With Learning screen. */
 .pair .kpi{margin-bottom:20px}
 .pair .col .phone{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .pair .col:hover .phone{transform:translateY(calc(-10px / var(--z, 1)))}
@@ -259,7 +259,7 @@ body{background:var(--bg)}
 .fold-in{min-height:0;overflow:hidden}
 .fold .md-panel{max-width:none}
 .route-x{margin:18px 0 4px}
-/* the value: always two lines, the number, then what it is for (his note 11-25-26: "There should be a standard") */
+/* the value: always two lines, the number, then what it is for */
 .val{flex-direction:column;align-items:flex-start;gap:6px}
 /* footer: the demo note at the left, who made it at the right */
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
@@ -500,7 +500,7 @@ a.logo{color:inherit;text-decoration:none;cursor:pointer;border-radius:4px}
 .tw-d{color:var(--soft);font-size:15px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
 .foot a{color:var(--gold-text);text-underline-offset:3px}
-/* motion: a gold light sweeps down each scroll once as it comes into view (his round 4 pick) */
+/* motion: a gold light sweeps down each scroll once as it comes into view */
 .sweep .sheet{position:relative}
 .sweep .sheet::after{content:"";position:absolute;left:0;right:0;top:-40%;height:40%;pointer-events:none;z-index:1;background:linear-gradient(transparent,var(--glow),transparent);opacity:0}
 .sweep.in .sheet::after{animation:sweep 1.8s cubic-bezier(.3,.6,.3,1) forwards}

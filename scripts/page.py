@@ -102,7 +102,7 @@ class Page:
                 f'</span></div></div>')
 
     def rows(self, l, t):
-        """Today and The Learning, then Time Saved and The Value set apart with green labels (his pick, 11-28-26). The
+        """Today and The Learning, then Time Saved and The Value set apart with green labels. The
         value is always a number: dollars a month, else the measured result (never "Not Priced": 11-28-26)."""
         m, r = t.get("money"), l.get("result")
         pay = []
