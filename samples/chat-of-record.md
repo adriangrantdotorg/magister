@@ -1,8 +1,8 @@
 <!--
-The chat replies that were signed off for the example data (Plugin V7, 11-29-26).
+The approved chat replies for the example data.
 On example data the plugin prints these word for word; Claude relays them as its whole reply.
-Only {page} (the learnings page's path) and {sent_at} (when the send ran) are filled in.
-Links are bare domains: the terminal prints a Markdown link's address twice (tested 11-29-26).
+Only {page} (the learnings page's path) and {sent_at} (when the send ran) are filled in. Change a word only on purpose: these are the words of record.
+Links are bare domains: the terminal prints a Markdown link's address twice.
 -->
 
 ## question
