@@ -15,7 +15,10 @@ Talk to the user in plain words. Nothing leaves their computer: never send log t
 
 ## Write so anyone can follow
 
-The person reading may have never heard of these companies, and may not know this tool's words. Every reply:
+The person reading may have never heard of these companies, and may not know this tool's words. Every reply you
+write yourself follows the rules below. A block the script prints between `<<<MAGISTER-REPLY` markers is not yours to
+write: it is already signed-off copy, so relay it exactly as section 5 says, even where a rule below would word it
+differently.
 
 - **Name each company the first time it appears, in that reply:** its name in bold, then what it sells or does and its
   website in brackets, exactly as `lessons status` prints it. Write the website as a link. Example:
@@ -24,7 +27,7 @@ The person reading may have never heard of these companies, and may not know thi
 - **Rates are percentages that say what they are of:** "kept 25% of customers who started to cancel", "keeps about
   10% of users", never "1 in 4" and never a bare "kept 10%". An offer or feature name is in quotes and Title Case
   ("Skip Next Month"). The reason it worked is its own line starting "Insight:". This goes for chat, the findings file
-  and every line you write; only quotes from the logs stay word for word.
+  and every line you write; quotes from the logs and a `MAGISTER-REPLY` block stay word for word.
 - **Say which way a lesson travels in words:** "from HeySunday to Live it Up", never an arrow alone.
 - **Explain these words the first time you use them:** a *log* is the record of one AI agent work session; an
   *agent-hour* is an hour an AI agent spent working; an *instructions file* is the file a company's agents read at the
@@ -119,8 +122,11 @@ Then run `lessons report --findings <that file>`.
 **Example data: the reply is fixed, word for word.** When `report` prints a block between
 `<<<MAGISTER-REPLY` and `MAGISTER-REPLY>>>`, open the page first (`open "<page path>"`), then your whole reply is
 that block exactly: every word, line break, quote mark and `**` as printed, without the two marker lines, and
-nothing before or after it (no greeting, no summary, no table, no note about what you did). The rest of this
-section is for real company data, or an example run whose block did not print.
+nothing before or after it (no greeting, no summary, no table, no note about what you did). Never reword a line of
+it, not even a word the rules in "Write so anyone can follow" would change ("CTA", "generate", "daily tickets"): those
+words were chosen and signed off. The one exception: if the page did not open, the "Learnings page" line says so and
+gives its path; every other line stays exactly as printed. The rest of this section is for real company data, or an
+example run whose block did not print.
 
 In chat, lead with the biggest lesson as a short card, in this shape:
 
@@ -133,7 +139,8 @@ In chat, lead with the biggest lesson as a short card, in this shape:
 Then one line per other lesson ("Lesson 2, from Live it Up to HeySunday: …"), then the totals line with each number's
 meaning: the dollars a month in lessons not shared yet and the days of testing another company can skip.
 
-Leave work built twice out of the chat reply, and its agent-hours and lines of code out of the totals: once both companies have built it, nobody can act on it. It stays in the ledger file.
+Leave work built twice out of the chat reply, and its agent-hours and lines of code out of the totals: once both
+companies have built it, nobody can act on it. It stays in the ledger file.
 Open the page for them: `open "<page path report printed>"`.
 End with how to share, as its own line: **Say `/magister send all`** to send every lesson to the companies it helps,
 with what that is worth in total; one lesson is `/magister send lesson 1 to Live it Up`. Always write
